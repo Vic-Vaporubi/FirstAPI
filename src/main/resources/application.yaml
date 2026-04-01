@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: fapi
+
+server:
+  port: 2324
